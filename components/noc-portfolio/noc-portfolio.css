@@ -1,0 +1,1505 @@
+.noc-portfolio-root {
+  --bg: #080c12;
+  --bg2: #0d1520;
+  --border: #1a2d42;
+  --text: #b0c4d8;
+  --text2: #6a8a9f;
+  --cyan: #00d4ff;
+  --green: #00e88a;
+  --amber: #ffb700;
+  --red: #ff4455;
+  --white: #dce8f0;
+}
+
+.noc-portfolio-root.light {
+  --bg: #e6edf6;
+  --bg2: #ffffff;
+  --border: #c2d0e3;
+  --text: #1a2d42;
+  --text2: #4a6782;
+  --cyan: #006699;
+  --green: #0a6b47;
+  --amber: #8a5500;
+  --red: #b01028;
+  --white: #0f1f33;
+}
+
+/* Light mode: layout, depth, and control surfaces */
+.noc-portfolio-root.light {
+  background: linear-gradient(
+    165deg,
+    #f2f6fb 0%,
+    #e8eff7 42%,
+    #e4ecf5 100%
+  );
+  color: var(--text);
+}
+
+.noc-portfolio-root.light::after {
+  background-image:
+    linear-gradient(rgba(0, 102, 153, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 102, 153, 0.055) 1px, transparent 1px);
+  opacity: 0.9;
+}
+
+.noc-portfolio-root.light nav {
+  background: rgba(255, 255, 255, 0.78);
+  border-bottom: 1px solid rgba(180, 200, 222, 0.65);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.9) inset,
+    0 6px 28px -8px rgba(18, 45, 85, 0.1);
+  backdrop-filter: blur(14px) saturate(1.4);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+}
+
+.noc-portfolio-root.light .nav-right a:hover {
+  background: rgba(0, 102, 153, 0.09);
+}
+
+.noc-portfolio-root.light .theme-btn {
+  background: #eef3f9;
+  border-color: #b8c9dc;
+  color: var(--cyan);
+}
+
+.noc-portfolio-root.light .theme-btn:hover {
+  background: #e2ebf5;
+  border-color: #9fb4cc;
+}
+
+.noc-portfolio-root.light .dot-live {
+  box-shadow:
+    0 0 0 2px rgba(255, 255, 255, 0.95),
+    0 0 12px rgba(10, 107, 71, 0.45);
+}
+
+.noc-portfolio-root.light h1.name {
+  letter-spacing: -0.02em;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.noc-portfolio-root.light .summary {
+  color: #2a3f56;
+}
+
+.noc-portfolio-root.light .btn-p {
+  color: #fff;
+  background: linear-gradient(165deg, #0a7eb8 0%, #006090 100%);
+  box-shadow:
+    0 2px 4px rgba(0, 60, 95, 0.12),
+    0 6px 16px rgba(0, 80, 120, 0.18);
+}
+
+.noc-portfolio-root.light .btn-p:hover {
+  opacity: 1;
+  filter: brightness(1.06);
+  box-shadow:
+    0 4px 8px rgba(0, 60, 95, 0.14),
+    0 10px 24px rgba(0, 80, 120, 0.22);
+}
+
+.noc-portfolio-root.light .btn-s {
+  background: #f4f7fb;
+  border-color: #b8c9dc;
+  color: var(--text);
+}
+
+.noc-portfolio-root.light .btn-s:hover {
+  background: #eaf1f8;
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.noc-portfolio-root.light .card,
+.noc-portfolio-root.light .sk-card,
+.noc-portfolio-root.light .proj-card,
+.noc-portfolio-root.light .contact-card,
+.noc-portfolio-root.light .status-card {
+  background: #ffffff;
+  border-color: #cddae8;
+  box-shadow:
+    0 1px 2px rgba(18, 45, 80, 0.04),
+    0 8px 32px -6px rgba(18, 45, 80, 0.08);
+}
+
+.noc-portfolio-root.light .card.dim {
+  background: #f8fafc;
+  border-color: #d2deeb;
+}
+
+.noc-portfolio-root.light .sk-cat {
+  border-bottom-color: #dfe8f2;
+}
+
+.noc-portfolio-root.light .pill {
+  background: rgba(0, 102, 153, 0.07);
+  border-color: #c5d4e5;
+  color: #3d5a73;
+}
+
+.noc-portfolio-root.light .pill:hover {
+  background: rgba(0, 102, 153, 0.12);
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.noc-portfolio-root.light .badge {
+  background: rgba(10, 107, 71, 0.1);
+  border-color: rgba(10, 107, 71, 0.28);
+  color: var(--green);
+}
+
+.noc-portfolio-root.light .badge.old {
+  background: rgba(0, 102, 153, 0.06);
+  color: var(--text2);
+  border-color: #cddae8;
+}
+
+.noc-portfolio-root.light .sc-row {
+  border-bottom-color: #e2ebf4;
+}
+
+.noc-portfolio-root.light .prog-bar {
+  background: #dce5f0;
+}
+
+.noc-portfolio-root.light .cert-item {
+  border-bottom-color: #e2ebf4;
+}
+
+.noc-portfolio-root.light .c-row {
+  border-bottom-color: #e2ebf4;
+}
+
+.noc-portfolio-root.light .prog-row {
+  border-top-color: #e2ebf4;
+}
+
+.noc-portfolio-root.light .exp-dot {
+  background: #f2f6fb;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.9);
+}
+
+.noc-portfolio-root.light .exp-dot.old {
+  background: #f8fafc;
+}
+
+.noc-portfolio-root.light > footer {
+  border-top-color: #cddae8;
+  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.55));
+  color: var(--text2);
+}
+
+.noc-portfolio-root.light .footer-clock {
+  color: var(--cyan);
+  font-weight: 500;
+}
+
+.noc-portfolio-root.light .sh {
+  border-left-width: 3px;
+  padding: 6px 0 6px 14px;
+  margin-bottom: 28px;
+  color: #004d73;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 102, 153, 0.09),
+    transparent 85%
+  );
+  border-radius: 0 6px 6px 0;
+}
+
+.noc-portfolio-root.light .hero-tag {
+  color: #7a4800;
+}
+
+.noc-portfolio-root.light .role-line {
+  color: #0a5c3d;
+}
+
+.noc-portfolio-root.light .exp-wrap::before {
+  width: 2px;
+  border-radius: 2px;
+  background: linear-gradient(
+    to bottom,
+    var(--cyan),
+    rgba(0, 102, 153, 0.2)
+  );
+}
+
+.noc-portfolio-root.light .proj-num {
+  color: #9eb0c4;
+}
+
+.noc-portfolio-root.light .proj-desc {
+  color: #2c4258;
+}
+
+.noc-portfolio-root.light .edu-sub,
+.noc-portfolio-root.light .edu-grad {
+  color: #4d6780;
+}
+
+.noc-portfolio-root.light .c-val a {
+  font-weight: 500;
+  text-underline-offset: 3px;
+}
+
+.noc-portfolio-root.light .c-val a:hover {
+  color: #004d73;
+}
+
+.noc-portfolio-root.light .nav-right a:focus-visible,
+.noc-portfolio-root.light .theme-btn:focus-visible,
+.noc-portfolio-root.light .btn-p:focus-visible,
+.noc-portfolio-root.light .btn-s:focus-visible,
+.noc-portfolio-root.light .c-val a:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+.noc-portfolio-root,
+.noc-portfolio-root * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.noc-portfolio-root {
+  scroll-behavior: smooth;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-portfolio-inter), "Inter", sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+  position: relative;
+}
+
+.noc-portfolio-root::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(0, 212, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 212, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  animation: noc-grid-drift 28s linear infinite;
+}
+
+.noc-portfolio-root nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg2);
+  border-bottom: 1px solid var(--border);
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 54px;
+}
+
+.noc-portfolio-root .nav-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.noc-portfolio-root .dot-live {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 8px var(--green);
+  animation: noc-blink 2s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+@keyframes noc-blink {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.3;
+  }
+}
+
+.noc-portfolio-root .nav-status {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: var(--green);
+}
+
+.noc-portfolio-root .nav-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.noc-portfolio-root .nav-right a {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text2);
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 3px;
+  transition:
+    transform 0.2s ease,
+    color 0.2s,
+    background 0.2s;
+}
+
+.noc-portfolio-root .nav-right a:hover {
+  color: var(--cyan);
+  background: rgba(0, 212, 255, 0.07);
+}
+
+.noc-portfolio-root .theme-btn {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--cyan);
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 3px;
+  transition: background 0.2s;
+  margin-left: 4px;
+}
+
+.noc-portfolio-root .theme-btn:hover {
+  background: rgba(0, 212, 255, 0.1);
+}
+
+.noc-portfolio-root .wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.noc-portfolio-root section {
+  padding: 64px 0;
+}
+
+.noc-portfolio-root .hero {
+  padding: 80px 0 60px;
+}
+
+.noc-portfolio-root .hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 48px;
+  align-items: start;
+}
+
+.noc-portfolio-root .hero-tag {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 14px;
+}
+
+.noc-portfolio-root h1.name {
+  font-family: var(--font-portfolio-rajdhani), "Rajdhani", sans-serif;
+  font-weight: 700;
+  font-size: 54px;
+  line-height: 1.05;
+  color: var(--white);
+  margin-bottom: 8px;
+}
+
+.noc-portfolio-root h1.name span {
+  color: var(--cyan);
+}
+
+.noc-portfolio-root .role-line {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--green);
+  margin-bottom: 22px;
+}
+
+.noc-portfolio-root .summary {
+  color: var(--text);
+  max-width: 540px;
+  line-height: 1.75;
+  font-size: 15px;
+}
+
+.noc-portfolio-root .btns {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.noc-portfolio-root .btn-p {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  background: var(--cyan);
+  color: #000;
+  padding: 10px 22px;
+  border-radius: 3px;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.noc-portfolio-root .btn-p:hover {
+  opacity: 0.82;
+}
+
+.noc-portfolio-root .btn-s {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  background: none;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 10px 22px;
+  border-radius: 3px;
+  text-decoration: none;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.noc-portfolio-root .btn-s:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.noc-portfolio-root .status-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 22px;
+}
+
+.noc-portfolio-root .sc-title {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--amber);
+  margin-bottom: 16px;
+}
+
+.noc-portfolio-root .sc-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 12px;
+}
+
+.noc-portfolio-root .sc-row:last-child {
+  border-bottom: none;
+}
+
+.noc-portfolio-root .sc-k {
+  color: var(--text2);
+}
+
+.noc-portfolio-root .sc-v {
+  color: var(--white);
+}
+
+.noc-portfolio-root .sc-v.g {
+  color: var(--green);
+}
+
+.noc-portfolio-root .sc-v.c {
+  color: var(--cyan);
+}
+
+.noc-portfolio-root .sh {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  border-left: 2px solid var(--cyan);
+  padding-left: 12px;
+  margin-bottom: 32px;
+}
+
+.noc-portfolio-root .card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 28px;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.noc-portfolio-root .card::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: -1px;
+  width: 12px;
+  height: 12px;
+  border-top: 2px solid var(--cyan);
+  border-left: 2px solid var(--cyan);
+}
+
+.noc-portfolio-root .card::after {
+  content: "";
+  position: absolute;
+  bottom: -1px;
+  right: -1px;
+  width: 12px;
+  height: 12px;
+  border-bottom: 2px solid var(--cyan);
+  border-right: 2px solid var(--cyan);
+}
+
+.noc-portfolio-root .card.dim::before,
+.noc-portfolio-root .card.dim::after {
+  border-color: var(--border);
+}
+
+.noc-portfolio-root .exp-wrap {
+  position: relative;
+  padding-left: 28px;
+}
+
+.noc-portfolio-root .exp-wrap::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 12px;
+  bottom: 12px;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--cyan), transparent);
+}
+
+.noc-portfolio-root .exp-item {
+  position: relative;
+  margin-bottom: 24px;
+}
+
+.noc-portfolio-root .exp-dot {
+  position: absolute;
+  left: -36px;
+  top: 28px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid var(--cyan);
+  background: var(--bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.noc-portfolio-root .exp-dot span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--cyan);
+  display: block;
+}
+
+.noc-portfolio-root .exp-dot.old {
+  border-color: var(--border);
+}
+
+.noc-portfolio-root .exp-dot.old span {
+  background: var(--text2);
+}
+
+.noc-portfolio-root .exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.noc-portfolio-root .exp-role {
+  font-family: var(--font-portfolio-rajdhani), "Rajdhani", sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: var(--cyan);
+  margin-bottom: 5px;
+}
+
+.noc-portfolio-root .exp-role.dim {
+  color: var(--white);
+}
+
+.noc-portfolio-root .exp-co {
+  font-size: 13px;
+  color: var(--text2);
+  margin-bottom: 3px;
+}
+
+.noc-portfolio-root .exp-proj {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  color: var(--text2);
+}
+
+.noc-portfolio-root .badge {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  padding: 4px 12px;
+  border-radius: 3px;
+  white-space: nowrap;
+  background: rgba(0, 232, 138, 0.08);
+  color: var(--green);
+  border: 1px solid rgba(0, 232, 138, 0.25);
+}
+
+.noc-portfolio-root .badge.old {
+  background: rgba(0, 212, 255, 0.05);
+  color: var(--text2);
+  border-color: var(--border);
+}
+
+.noc-portfolio-root ul.resp {
+  list-style: none;
+}
+
+.noc-portfolio-root ul.resp li {
+  display: flex;
+  gap: 10px;
+  color: var(--text);
+  font-size: 14px;
+  padding: 4px 0;
+}
+
+.noc-portfolio-root ul.resp li::before {
+  content: "›";
+  color: var(--cyan);
+  flex-shrink: 0;
+  font-weight: bold;
+}
+
+.noc-portfolio-root .skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+.noc-portfolio-root .sk-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 22px;
+}
+
+.noc-portfolio-root .sk-cat {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 10px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.noc-portfolio-root .sk-cat.a {
+  color: var(--amber);
+}
+
+.noc-portfolio-root .sk-cat.c {
+  color: var(--cyan);
+}
+
+.noc-portfolio-root .sk-cat.g {
+  color: var(--green);
+}
+
+.noc-portfolio-root .sk-cat.r {
+  color: var(--red);
+}
+
+.noc-portfolio-root .sk-cat.t {
+  color: var(--text2);
+}
+
+.noc-portfolio-root .pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.noc-portfolio-root .pill {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 3px;
+  border: 1px solid var(--border);
+  color: var(--text2);
+  background: rgba(0, 212, 255, 0.04);
+  transition: all 0.2s;
+  cursor: default;
+}
+
+.noc-portfolio-root .pill:hover {
+  border-color: var(--cyan);
+  color: var(--cyan);
+  background: rgba(0, 212, 255, 0.1);
+}
+
+.noc-portfolio-root .attr-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.noc-portfolio-root .attr-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.noc-portfolio-root .attr-item::before {
+  content: "◆";
+  color: var(--green);
+}
+
+.noc-portfolio-root .proj-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 20px;
+}
+
+.noc-portfolio-root .proj-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 26px;
+  position: relative;
+}
+
+.noc-portfolio-root .proj-num {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 13px;
+  color: var(--border);
+}
+
+.noc-portfolio-root .proj-title {
+  font-family: var(--font-portfolio-rajdhani), "Rajdhani", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--cyan);
+  margin-bottom: 10px;
+  padding-right: 40px;
+  line-height: 1.3;
+}
+
+.noc-portfolio-root .proj-desc {
+  font-size: 13px;
+  color: var(--text);
+  margin-bottom: 16px;
+  line-height: 1.65;
+}
+
+.noc-portfolio-root .tech-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  color: var(--amber);
+}
+
+.noc-portfolio-root .tech-tag::before {
+  content: "#";
+}
+
+.noc-portfolio-root .two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.noc-portfolio-root .edu-deg {
+  font-family: var(--font-portfolio-rajdhani), "Rajdhani", sans-serif;
+  font-weight: 700;
+  font-size: 19px;
+  color: var(--cyan);
+  margin-bottom: 6px;
+}
+
+.noc-portfolio-root .edu-sub {
+  font-size: 13px;
+  color: var(--text2);
+  margin-bottom: 3px;
+}
+
+.noc-portfolio-root .edu-grad {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  color: var(--text2);
+  margin-top: 8px;
+}
+
+.noc-portfolio-root .prog-row {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.noc-portfolio-root .prog-label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  color: var(--text2);
+  margin-bottom: 8px;
+}
+
+.noc-portfolio-root .prog-label span:last-child {
+  color: var(--green);
+}
+
+.noc-portfolio-root .prog-bar {
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.noc-portfolio-root .prog-fill {
+  height: 100%;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--cyan), var(--green));
+  transform-origin: left;
+  transform: scaleX(1);
+  transition: transform 1.15s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.noc-portfolio-root .anim-reveal:not(.is-visible) .prog-fill {
+  transform: scaleX(0);
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .prog-fill {
+  transform: scaleX(1);
+}
+
+.noc-portfolio-root .cert-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.noc-portfolio-root .cert-item:last-child {
+  border-bottom: none;
+}
+
+.noc-portfolio-root .cert-check {
+  color: var(--green);
+  font-size: 16px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.noc-portfolio-root .contact-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 28px;
+  max-width: 500px;
+}
+
+.noc-portfolio-root .c-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.noc-portfolio-root .c-row:last-child {
+  border-bottom: none;
+}
+
+.noc-portfolio-root .c-key {
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--text2);
+  width: 80px;
+  flex-shrink: 0;
+}
+
+.noc-portfolio-root .c-val {
+  font-size: 14px;
+  color: var(--white);
+}
+
+.noc-portfolio-root .c-val a {
+  color: var(--cyan);
+  text-decoration: none;
+}
+
+.noc-portfolio-root .c-val a:hover {
+  text-decoration: underline;
+}
+
+.noc-portfolio-root > footer {
+  border-top: 1px solid var(--border);
+  padding: 24px 28px;
+  text-align: center;
+  font-family: var(--font-portfolio-share-tech), "Share Tech Mono", monospace;
+  font-size: 11px;
+  color: var(--text2);
+  letter-spacing: 0.08em;
+}
+
+/* ── Motion: scroll reveal & entrances ── */
+.noc-portfolio-root .anim-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  filter: blur(0);
+  transition:
+    opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  will-change: auto;
+}
+
+.noc-portfolio-root .skills-reveal-cell,
+.noc-portfolio-root .proj-reveal-cell {
+  display: flex;
+  min-width: 0;
+}
+
+.noc-portfolio-root .skills-reveal-cell .sk-card,
+.noc-portfolio-root .proj-reveal-cell .proj-card {
+  flex: 1;
+  width: 100%;
+}
+
+.noc-portfolio-root .exp-reveal {
+  display: block;
+}
+
+@keyframes noc-nav-slide {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes noc-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes noc-brand-in {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.noc-portfolio-root .nav-enter {
+  animation: noc-nav-slide 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.noc-portfolio-root .nav-brand-enter {
+  animation: noc-brand-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.08s both;
+}
+
+.noc-portfolio-root .nav-right-enter > * {
+  animation: noc-fade-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.noc-portfolio-root .nav-right-enter > *:nth-child(1) {
+  animation-delay: 0.12s;
+}
+
+.noc-portfolio-root .nav-right-enter > *:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.noc-portfolio-root .nav-right-enter > *:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.noc-portfolio-root .nav-right-enter > *:nth-child(4) {
+  animation-delay: 0.24s;
+}
+
+.noc-portfolio-root .nav-right-enter > *:nth-child(5) {
+  animation-delay: 0.28s;
+}
+
+.noc-portfolio-root .nav-right-enter > *:nth-child(6) {
+  animation-delay: 0.32s;
+}
+
+.noc-portfolio-root .hero-copy > * {
+  opacity: 0;
+  transform: translateY(16px);
+  transition:
+    opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.noc-portfolio-root .hero-grid.is-visible .hero-copy > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.noc-portfolio-root .hero-grid.is-visible .hero-copy > *:nth-child(1) {
+  transition-delay: 0.06s;
+}
+
+.noc-portfolio-root .hero-grid.is-visible .hero-copy > *:nth-child(2) {
+  transition-delay: 0.12s;
+}
+
+.noc-portfolio-root .hero-grid.is-visible .hero-copy > *:nth-child(3) {
+  transition-delay: 0.18s;
+}
+
+.noc-portfolio-root .hero-grid.is-visible .hero-copy > *:nth-child(4) {
+  transition-delay: 0.24s;
+}
+
+.noc-portfolio-root .hero-grid.is-visible .hero-copy > *:nth-child(5) {
+  transition-delay: 0.3s;
+}
+
+.noc-portfolio-root .status-card-enter .sc-title,
+.noc-portfolio-root .status-card-enter .sc-row {
+  opacity: 0;
+  transform: translateX(10px);
+  transition:
+    opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.noc-portfolio-root .hero-grid.is-visible .status-card-enter .sc-title {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.18s;
+}
+
+.noc-portfolio-root .hero-grid.is-visible .status-card-enter .sc-row:nth-child(2) {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.24s;
+}
+
+.noc-portfolio-root .hero-grid.is-visible .status-card-enter .sc-row:nth-child(3) {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.3s;
+}
+
+.noc-portfolio-root .hero-grid.is-visible .status-card-enter .sc-row:nth-child(4) {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.36s;
+}
+
+.noc-portfolio-root .hero-grid.is-visible .status-card-enter .sc-row:nth-child(5) {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.42s;
+}
+
+.noc-portfolio-root .hero-grid.is-visible .status-card-enter .sc-row:nth-child(6) {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.48s;
+}
+
+.noc-portfolio-root .hero-grid.is-visible .status-card-enter .sc-row:nth-child(7) {
+  opacity: 1;
+  transform: translateX(0);
+  transition-delay: 0.54s;
+}
+
+.noc-portfolio-root .card,
+.noc-portfolio-root .sk-card,
+.noc-portfolio-root .proj-card,
+.noc-portfolio-root .contact-card,
+.noc-portfolio-root .status-card {
+  transition:
+    transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.35s ease,
+    border-color 0.25s ease;
+}
+
+.noc-portfolio-root .card:hover,
+.noc-portfolio-root .sk-card:hover,
+.noc-portfolio-root .proj-card:hover,
+.noc-portfolio-root .contact-card:hover,
+.noc-portfolio-root .status-card-enter:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 40px rgba(0, 212, 255, 0.06);
+}
+
+.noc-portfolio-root.light .card:hover,
+.noc-portfolio-root.light .sk-card:hover,
+.noc-portfolio-root.light .proj-card:hover,
+.noc-portfolio-root.light .contact-card:hover,
+.noc-portfolio-root.light .status-card-enter:hover {
+  transform: translateY(-4px);
+  border-color: #b0c6dc;
+  box-shadow:
+    0 4px 8px rgba(18, 45, 80, 0.05),
+    0 22px 52px -14px rgba(18, 45, 80, 0.16);
+}
+
+.noc-portfolio-root .btn-p,
+.noc-portfolio-root .btn-s,
+.noc-portfolio-root .theme-btn {
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.noc-portfolio-root .btn-p:active,
+.noc-portfolio-root .btn-s:active,
+.noc-portfolio-root .theme-btn:active {
+  transform: scale(0.97);
+}
+
+.noc-portfolio-root .nav-right a:hover {
+  transform: translateY(-1px);
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .exp-dot {
+  animation: noc-dot-pop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+@keyframes noc-dot-pop {
+  from {
+    transform: scale(0);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.noc-portfolio-root .anim-reveal.is-visible ul.resp li {
+  opacity: 0;
+  animation: noc-li-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible ul.resp li:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible ul.resp li:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible ul.resp li:nth-child(3) {
+  animation-delay: 0.15s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible ul.resp li:nth-child(4) {
+  animation-delay: 0.2s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible ul.resp li:nth-child(5) {
+  animation-delay: 0.25s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible ul.resp li:nth-child(6) {
+  animation-delay: 0.3s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible ul.resp li:nth-child(7) {
+  animation-delay: 0.35s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible ul.resp li:nth-child(8) {
+  animation-delay: 0.4s;
+}
+
+@keyframes noc-li-in {
+  from {
+    opacity: 0;
+    transform: translateX(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill {
+  opacity: 0;
+  animation: noc-pill-in 0.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(1) {
+  animation-delay: 0.02s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(3) {
+  animation-delay: 0.08s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(4) {
+  animation-delay: 0.11s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(5) {
+  animation-delay: 0.14s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(6) {
+  animation-delay: 0.17s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(7) {
+  animation-delay: 0.2s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(8) {
+  animation-delay: 0.23s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(9) {
+  animation-delay: 0.26s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(10) {
+  animation-delay: 0.29s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(11) {
+  animation-delay: 0.32s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .pill:nth-child(12) {
+  animation-delay: 0.35s;
+}
+
+@keyframes noc-pill-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .attr-item {
+  opacity: 0;
+  animation: noc-li-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .attr-item:nth-child(1) {
+  animation-delay: 0.06s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .attr-item:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .attr-item:nth-child(3) {
+  animation-delay: 0.18s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .attr-item:nth-child(4) {
+  animation-delay: 0.24s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .cert-item {
+  opacity: 0;
+  animation: noc-li-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .cert-item:nth-child(1) {
+  animation-delay: 0.06s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .cert-item:nth-child(2) {
+  animation-delay: 0.12s;
+}
+
+.noc-portfolio-root .anim-reveal.is-visible .cert-item:nth-child(3) {
+  animation-delay: 0.18s;
+}
+
+.noc-portfolio-root .footer-reveal.footer-reveal {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.noc-portfolio-root .footer-clock {
+  display: inline-block;
+  font-variant-numeric: tabular-nums;
+  min-width: 7ch;
+  transition: color 0.3s ease;
+}
+
+@keyframes noc-grid-drift {
+  0% {
+    background-position: 0 0, 0 0;
+  }
+  100% {
+    background-position: 48px 48px, 48px 48px;
+  }
+}
+
+@media (max-width: 720px) {
+  .noc-portfolio-root .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .noc-portfolio-root .status-card {
+    display: none;
+  }
+
+  .noc-portfolio-root .two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .noc-portfolio-root h1.name {
+    font-size: 38px;
+  }
+
+  .noc-portfolio-root .nav-right a {
+    display: none;
+  }
+
+  .noc-portfolio-root .nav-right a.m {
+    display: block;
+  }
+
+  .noc-portfolio-root .wrap {
+    padding: 0 16px;
+  }
+
+  .noc-portfolio-root nav {
+    padding: 0 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .noc-portfolio-root .anim-reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+    filter: none;
+    will-change: auto;
+  }
+
+  .noc-portfolio-root .nav-enter,
+  .noc-portfolio-root .nav-brand-enter,
+  .noc-portfolio-root .nav-right-enter > *,
+  .noc-portfolio-root .dot-live,
+  .noc-portfolio-root .hero-copy > *,
+  .noc-portfolio-root .status-card-enter .sc-title,
+  .noc-portfolio-root .status-card-enter .sc-row,
+  .noc-portfolio-root .anim-reveal.is-visible .exp-dot,
+  .noc-portfolio-root .anim-reveal.is-visible ul.resp li,
+  .noc-portfolio-root .anim-reveal.is-visible .pill,
+  .noc-portfolio-root .anim-reveal.is-visible .attr-item,
+  .noc-portfolio-root .anim-reveal.is-visible .cert-item {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .noc-portfolio-root .hero-grid.is-visible .hero-copy > *,
+  .noc-portfolio-root .hero-grid.is-visible .status-card-enter .sc-title,
+  .noc-portfolio-root .hero-grid.is-visible .status-card-enter .sc-row {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .noc-portfolio-root .prog-fill,
+  .noc-portfolio-root .anim-reveal:not(.is-visible) .prog-fill {
+    transform: scaleX(1) !important;
+    transition: none !important;
+  }
+
+  .noc-portfolio-root::after {
+    animation: none;
+  }
+
+  .noc-portfolio-root .card,
+  .noc-portfolio-root .sk-card,
+  .noc-portfolio-root .proj-card,
+  .noc-portfolio-root .contact-card,
+  .noc-portfolio-root .status-card {
+    transition: none;
+  }
+
+  .noc-portfolio-root .card:hover,
+  .noc-portfolio-root .sk-card:hover,
+  .noc-portfolio-root .proj-card:hover,
+  .noc-portfolio-root .contact-card:hover,
+  .noc-portfolio-root .status-card-enter:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .noc-portfolio-root .btn-p:active,
+  .noc-portfolio-root .btn-s:active,
+  .noc-portfolio-root .theme-btn:active {
+    transform: none;
+  }
+
+  .noc-portfolio-root .nav-right a:hover {
+    transform: none;
+  }
+}

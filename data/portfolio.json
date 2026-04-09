@@ -1,0 +1,123 @@
+{
+  "basics": {
+    "name": "Jerome Idhaya Michael",
+    "title": "Network Operations Center (NOC) Engineer",
+    "email": "jeromeregi@gmail.com",
+    "phone": "+91 9578210715",
+    "location": "Sholinganallur, Chennai, Tamil Nadu, India",
+    "summary": "NOC Engineer with <strong style=\"color:var(--cyan)\">2 years</strong> of experience in network monitoring, incident management, and telecom infrastructure support. Skilled in troubleshooting, SLA management, and ITIL processes. Experienced in handling central office equipment and ensuring <strong style=\"color:var(--green)\">high network uptime</strong>."
+  },
+  "experience": [
+    {
+      "role": "Associate Engineer – NOC",
+      "company": "Lobo Staffing Solution Pvt Ltd",
+      "client": "Client: Nokia",
+      "project": "Frontier Communications (US)",
+      "duration": "2024 – Present",
+      "current": true,
+      "responsibilities": [
+        "Monitor network performance and alarms to ensure uptime",
+        "Perform real-time fault detection using <strong style=\"color:var(--cyan)\">Netcool, SYNC, Matrix</strong>",
+        "Troubleshoot L1 network issues and escalate when needed",
+        "Manage incidents following ITIL and SLA processes",
+        "Create and track trouble tickets",
+        "Coordinate with Tier 2 teams and field engineers",
+        "Support change management activities"
+      ]
+    },
+    {
+      "role": "Network Surveillance Data & Operations Engineer",
+      "company": "Lobo Staffing Solutions",
+      "client": "Deployed at Tata Communications",
+      "project": "Nokia – Frontier Communications",
+      "duration": "2023 – 2024",
+      "current": false,
+      "responsibilities": [
+        "Provided L1 and L2 support for network services",
+        "Resolved connectivity issues and performed root cause analysis",
+        "Handled incidents related to routers, VLANs, DSLAM, and BNG",
+        "Troubleshot broadband issues like packet loss and congestion",
+        "Configured ports and interfaces for service provisioning",
+        "Managed fiber issues, IP outages, and Metro-E complaints",
+        "Worked with ITIL processes for incident and change management"
+      ]
+    }
+  ],
+  "skills": {
+    "networking": [
+      "Network Monitoring",
+      "Troubleshooting",
+      "LAN Configuration",
+      "Incident Management",
+      "SLA Management",
+      "Telecom Operations"
+    ],
+    "tools": [
+      "Netcool",
+      "SYNC",
+      "Matrix 4/5/6",
+      "DSLNET",
+      "ISA",
+      "AMS",
+      "NMARS",
+      "TNPM",
+      "OSS Fios",
+      "Jump Server",
+      "VQC",
+      "SGD"
+    ],
+    "hardware": [
+      "Cisco",
+      "Juniper",
+      "Nokia",
+      "ADTRAN",
+      "Alcatel-Lucent",
+      "Ciena",
+      "Motorola",
+      "Tellabs"
+    ],
+    "programming": ["Python", "HTML", "Java"],
+    "os": ["Windows", "Ubuntu"],
+    "other": [
+      "ITIL Process",
+      "Hardware Installation",
+      "System Troubleshooting"
+    ]
+  },
+  "projects": [
+    {
+      "name": "Privacy-Preserving Data Sharing in Cloud",
+      "tech": ["Java", "MySQL"],
+      "description": "Developed a secure cloud-based data sharing system using encryption and secret sharing techniques."
+    },
+    {
+      "name": "Smart Connectivity for Road Safety (IoT)",
+      "tech": ["Python", "Arduino"],
+      "description": "Built a dynamic road sign system that updates in real-time based on road conditions using IoT sensors."
+    }
+  ],
+  "education": {
+    "degree": "B.E. Computer Science and Engineering",
+    "university": "Anna University",
+    "college": "Pandian Saraswathi Yadav Engineering College",
+    "year": "2023",
+    "score": "82%",
+    "scoreNum": 82
+  },
+  "certifications": [
+    "IT Network System Administration – Tamil Nadu Skill Development Corporation",
+    "LAN Cable Binding Training",
+    "IPv4 Addressing & Network Communication Basics"
+  ],
+  "strengths": [
+    "Team Collaboration",
+    "Quick Learner",
+    "Problem-Solving Mindset",
+    "Adaptability"
+  ],
+  "interests": [
+    "Networking",
+    "System Troubleshooting",
+    "Learning New Technologies"
+  ]
+}
